@@ -1,0 +1,87 @@
+/* Write your CSS here */
+.bg-container {
+  background: linear-gradient(to right, #f9d423, #e2a139);
+  padding: 10px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.bg-inner-container {
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 40vw;
+  height: 80vh;
+  border-radius: 10px;
+}
+.img {
+  height: 30vh;
+}
+.button {
+  background-color: #e2a139;
+  color: #a35200;
+  border-width: 0px;
+  height: 30px;
+  font-family: Roboto;
+  margin-bottom: 10px;
+}
+.display-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #334155;
+  font-family: roboto;
+  font-size: 10px;
+}
+.head1 {
+  margin: 10px;
+}
+.head2 {
+  margin: 10px;
+}
+.head3 {
+  margin: 10px;
+}
+.heading1 {
+  color: #a35200;
+  font-family: roboto;
+  font-size: 40px;
+  margin-bottom: 0px;
+}
+.heading2 {
+  color: #334155;
+  font-family: roboto;
+  font-size: 30px;
+  margin-bottom: 0px;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg) translateX(0);
+  }
+  25% {
+    transform: rotate(90deg) translateX(20px);
+  }
+  50% {
+    transform: rotate(180deg) translateX(-20px);
+  }
+  75% {
+    transform: rotate(270deg) translateX(20px);
+  }
+  100% {
+    transform: rotate(360deg) translateX(0);
+  }
+}
+
+.spinning {
+  animation: spin 0.6s linear infinite;
+}
+
+.button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
